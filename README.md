@@ -1,8 +1,8 @@
-﻿# dgs-ai-first
+﻿# dgs-ai-first — Cenário 2
 
-Repositório de certificação da **Trilha AI First — DGS / DB1 Global Software**.
+Artefatos da **Fase 2 — Estruturação** da Trilha AI First (DGS / DB1 Global Software).
 
-Organizado por cenário e fase. Cada pasta agrupa os artefatos de um papel específico (QA, Tech Lead, Product Specialist, Delivery Manager) ao longo das fases do programa.
+> Branch: `cenario-2` | [Ver Cenário 1](../../tree/cenario-1)
 
 ---
 
@@ -10,34 +10,25 @@ Organizado por cenário e fase. Cada pasta agrupa os artefatos de um papel espec
 
 ```
 .
-├── avaliacao/           # Rubricas de avaliação e critérios de score por fase
-│   ├── fase-1/          # Cenário 1 — Fase de Entendimento
-│   └── fase-2/          # Cenário 2 — Fase de Estruturação
+├── avaliacao/fase-2/        # Rubrica e critérios de avaliação da Fase 2
 │
-├── documentacao/        # Documentação de referência e projeto simulado
-│   ├── fase-1/          # Docs originais NovaTech (políticas, SLAs, procedimentos)
-│   └── fase-2/          # Anexos e repositório novatech-assistant (projeto âncora)
-│       └── novatech-assistant/   # Projeto completo: src, skills, specs, infra
+├── documentacao/fase-2/     # Anexos e projeto âncora NovaTech Assistant
+│   └── novatech-assistant/  # Projeto completo: src, skills, specs, infra, prompts
 │
-└── exercicios/          # Respostas dos exercícios por fase
-    ├── fase-1/          # Exercícios 1.1, 1.2, 1.3
-    └── fase-2/          # Exercícios 2.1, 2.2, 2.3
+└── exercicios/fase-2/       # Exercícios 2.1, 2.2, 2.3
 ```
 
 ---
 
-## Fases
+## Fase 2 — Estruturação
 
-| Fase | Cenário | Foco |
-|------|---------|------|
-| Fase 1 | Cenário-Âncora 1 | Entendimento de sistemas RAG — identificação de falhas, análise de documentação |
-| Fase 2 | Cenário-Âncora 2 | Estruturação do trabalho — AGENTS.md, specs SDD, skills de geração de testes |
+Foco: estruturação do trabalho de desenvolvimento assistido por IA — criação de `AGENTS.md`, specs no formato SDD, skills de geração de código e testes, system prompt e pipeline RAG.
 
 ---
 
 ## Projeto âncora — NovaTech Assistant
 
-O projeto simulado usado nos exercícios é o **NovaTech Assistant**, um assistente RAG de atendimento de logística construído com Azure Functions + Azure AI Search + Azure OpenAI.
+Assistente RAG de atendimento de logística construído com Azure Functions + Azure AI Search + Azure OpenAI.
 
 Localização: [`documentacao/fase-2/novatech-assistant/`](documentacao/fase-2/novatech-assistant/)
 
